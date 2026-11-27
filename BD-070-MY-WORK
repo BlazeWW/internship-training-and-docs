@@ -1,0 +1,67 @@
+
+
+
+
+---
+
+BD-070 - Release Acceptance and Operations Pack
+Team 10: Cloud Architecture and Release
+
+What I did
+- I opened the BlazeDiagnosis repo on GitHub.
+- I read Issue #162 - BD-070 Release acceptance.
+- I made a new branch called `bd-070-my-work`.
+- I made a new file called `docs/BD-070-release-pack.md`.
+- I wrote the deployment, backup, monitoring, incident response and rollback steps.
+- I wrote the Go / No-Go form.
+- I saved my work and made a Pull Request.
+- I asked the Technical Lead to check it.
+
+What I learned
+- How to use GitHub branches and Pull Requests.
+- How to do a backup and restore.
+- How to check if a website is safe to release.
+- How to do a rollback if the new version breaks.
+- If there is a security problem, the answer is NO-GO.
+
+1. Backup
+- Backup daily at 02:00
+- Keep backups for 30 days
+- Backup = database + uploaded files
+
+2. Restore Test
+- Test restore every month
+- Restore to test system, not live system
+- Check: can we login, can we see old cases
+- If restore fails, fix it same day
+
+3. Monitoring
+- Check: Is website up?
+- Check: Is login working?
+- Check: Is database working?
+- If down, alert admin
+
+4. Incident Response
+- Step 1: Find problem
+- Step 2: Tell users: "We are fixing it"
+- Step 3: Fix it
+- Step 4: Write what happened
+
+5. Rollback
+- If new version breaks, go back to old version
+- Tell users what happened
+- Fix problem, then try again
+
+6. Go / No-Go Sign-off
+- Tested by: ___
+- Date: ___
+- Backup done? Yes / No
+- Restore tested? Yes / No
+- Security problem? Yes / No
+- Approved: Go / No-Go
+
+---
+
+Paste that. Then press *Ctrl + S* to Save.
+
+Then go back to GitHub Desktop. Tell me when it says *1 changed file*.
