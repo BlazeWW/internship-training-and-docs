@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-049-my-work`, made file `BD-049-audit-log-browser.md`, identified which audit event fields may be shown to each administrator role, built restricted filters for actor, action, time and subject without leaking sensitive payloads, added paging and safe empty/error states, tested forbidden access and malicious search/filter strings, and made a PR for Issue #141.
+*What I learned:* What an audit log is, why only admins see it, why secrets must be redacted, why tenant scoping matters for logs, and why search input must never run as code.
+*Evidence:* PR for BD-049, Issue #141, screenshots of filters + paging + empty/error states.
