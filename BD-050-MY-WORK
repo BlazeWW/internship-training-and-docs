@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-050-my-work`, made file `BD-050-design-tokens-audit.md`, inventoried repeated spacing, typography, colour and focus styles in current components, created a small token consistency report and proposed safe consolidation, applied changes to representative shared components without introducing another design system, checked contrast and layout regressions in light/dark mode, and made a PR for Issue #142.
+*What I learned:* What a design token is, why 3 shades of blue is a problem, why focus must be consistent, and why we consolidate instead of building a new design system.
+*Evidence:* PR for BD-050, Issue #142, before/after screenshots on multiple portal screens.
