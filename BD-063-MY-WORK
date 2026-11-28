@@ -1,0 +1,3 @@
+*What I did:* I made branch `bd-063-my-work`, made file `BD-063-privacy-retention.md`, listed personal data for customer, vehicle, messaging and auth, documented purpose, who can see it, retention and deletion for each, listed gaps and questions for legal review, and made a PR for Issue #155.
+*What I learned:* What POPIA means, why we only collect what we need, why patients must only see their own data, and why a student cannot claim full POPIA compliance alone.
+*Evidence:* PR for BD-063, Issue #155.
