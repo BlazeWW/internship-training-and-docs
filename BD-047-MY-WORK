@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-047-my-work`, made file `BD-047-workshop-branding.md`, inventoried allowed logo, colours and workshop display fields, provided real-time preview and persisted only validated tenant-owned settings, handled missing logo, unreadable contrast and file validation/size limits, tested tenant ownership and document preview consistency, and made a PR for Issue #139.
+*What I learned:* What workshop branding is, why preview must match quote and invoice exactly, why missing logo needs a fallback, why unreadable colours must be rejected, and why Tenant A must never edit Tenant B's brand.
+*Evidence:* PR for BD-047, Issue #139, screenshots of preview + quote + invoice with same branding.S
