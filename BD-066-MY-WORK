@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-066-my-work`, made file `BD-066-browser-e2e-tests.md`, wrote 4 user journeys for the 4 portals, tested happy paths and bad-access blocks, and made a PR for Issue #158.
+*What I learned:* What E2E testing is, how to test like a real user, and why one role must not enter another portal.
+*Evidence:* PR for BD-066, Issue #158.S
