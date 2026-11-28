@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-045-my-work`, made file `BD-045-subscriptions-entitlements.md`, defined approved subscription plan and entitlement contract with the product lead, persisted plan assignment and expiry/suspension state using tenant-scoped rules, guarded paid feature limits in server services, not just UI, tested valid downgrade, expired plan and forbidden premium action, and made a PR for Issue #137.
+*What I learned:* What subscription vs entitlement means, why limits must be enforced on server, why expired must be read-only not deleted, and why downgrade must preserve customer data.
+*Evidence:* PR for BD-045, Issue #137, screenshots of limit message + 403 blocked API + audit row.
