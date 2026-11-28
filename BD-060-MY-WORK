@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-060-my-work`, made file `BD-060-api-auth-audit.md`, listed API endpoints, tested IDOR/BOLA by trying to open another owner's ID, tested parameter tampering and malformed/oversized input, checked errors do not leak stack traces, and made a PR for Issue #152.
+*What I learned:* What IDOR/BOLA is, why server-side checks matter more than hiding buttons, why we must validate all input, and why error messages must not expose internals.
+*Evidence:* PR for BD-060, Issue #152.
