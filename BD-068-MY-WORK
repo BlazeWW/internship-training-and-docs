@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-068-my-work`, made file `BD-068-staging-deployment.md`, wrote how to deploy safely to staging, and made a PR for Issue #160.
+*What I learned:* How to keep staging and live separate, how to do health checks after deploy, and why failed tests must block promotion to live.
+*Evidence:* PR for BD-068, Issue #160.
