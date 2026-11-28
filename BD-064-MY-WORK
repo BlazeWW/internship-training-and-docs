@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-064-my-work`, created `.github/workflows/ci.yml` with pinned Node 20 and pnpm 9, frozen install, lint, typecheck, test and build, plus a doc file `BD-064-ci-quality-gates.md`, and made a PR for Issue #156.
+*What I learned:* What CI is, why frozen install matters, how a broken typecheck must block a merge, and why CI must never use production secrets.
+*Evidence:* PR for BD-064, Issue #156, CI logs screenshot.
