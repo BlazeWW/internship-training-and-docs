@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-069-my-work`, made file `BD-069-migration-gates.md`, wrote safety gate rules, and made a PR for Issue #161.
+*What I learned:* How to test database changes safely on a fake DB, how to stop a broken migration from going live, and how to rehearse restore from backup.
+*Evidence:* PR for BD-069, Issue #161.
