@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-055-my-work`, made file `BD-055-wcag-22-aa.md`, tested purchase/approval/form journeys with keyboard only and screen reader, ran axe/Lighthouse audit, fixed critical focus, label, error and contrast defects in shared components, and made a PR for Issue #147.
+*What I learned:* What WCAG 2.2 AA means, why placeholder is not a label, why errors need text not just colour, why focus must be visible, and why contrast 4.5:1 matters.
+*Evidence:* PR for BD-055, Issue #147, axe screenshots before/after.
