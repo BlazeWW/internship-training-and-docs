@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-056-my-work`, made file `BD-056-contextual-help-onboarding.md`, identified first-run questions for station and customer users, wrote short contextual hints for vehicle, status, upload, booking and quote, designed a dismissible 3-step onboarding guide for customer and station, and made a PR for Issue #148.
+*What I learned:* What contextual help is, why onboarding must be short and dismissible, why help must only describe real features, and why closing help must never delete form data.
+*Evidence:* PR for BD-056, Issue #148, screenshots of hints + tour.S
