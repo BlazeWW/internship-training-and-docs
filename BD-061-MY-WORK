@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-061-my-work`, made file `BD-061-dependency-secrets-audit.md`, ran `pnpm audit` and a secrets scan, recorded exact versions and findings, separated real risks from false positives, and made a PR for Issue #153.
+*What I learned:* What dependencies are, why old libraries are dangerous, what a secrets scan does, and why you must never paste a real password or key into a report.
+*Evidence:* PR for BD-061, Issue #153, audit logs screenshots (with secrets hidden).
