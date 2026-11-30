@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-017-my-work`, made file `BD-017-digital-inspection-checklist.md`, identified required inspection items and their expected input types, built configurable checklist rendering with required / optional items, comments and completion states, kept checklist data typed and compatible with a future persisted service, added keyboard / accessible validation, tested missing required answers, configured optional / required round-trip through adapter, and made a PR for Issue #109.
+_What I learned:_ What a digital inspection checklist is, why missing required answers must block completion, and why FAIL items must have a comment.
+_Evidence:_ PR for BD-017, Issue #109, screenshots of checklist + blocked completion + FAIL comment
