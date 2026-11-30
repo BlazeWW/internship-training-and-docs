@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-029-my-work`, made file `BD-029-parts-catalogue-search.md`, confirmed searchable fields in the parts DTO and supported provider interface, implemented typed search / filter component with stable loading / empty / error states, kept provider responses separate from manual fallback and explained uncertain fitment, tested pagination / filtering and sanitised result display, and made a PR for Issue #121.
+_What I learned:_ What parts catalogue search is, why provider and manual results must stay separate, and why empty / provider-down must never invent matches.
+_Evidence:_ PR for BD-029, Issue #121, screenshots of search + filters + pagination + provider-down state.
