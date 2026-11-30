@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-021-my-work`, made file `BD-021-customer-inspection-report.md`, defined the customer report DTO separately from the internal inspection record, rendered before / after evidence, severity and action summary without internal fields, handled incomplete inspections and missing photos gracefully, reviewed sample report on mobile and as a printable document, tested no-evidence case, and made a PR for Issue #113.
+_What I learned:_ What a customer-safe report is, why internal fields must be removed on server not just hidden, and why incomplete must never look complete.
+_Evidence:_ PR for BD-021, Issue #113, screenshots of report + mobile view + print view + no-leak check.
