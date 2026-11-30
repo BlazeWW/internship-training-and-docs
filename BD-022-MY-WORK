@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-022-my-work`, made file `BD-022-quote-draft-persistence.md`, traced quote-builder form state to stored drafts, items and status fields, implemented create / update / read with tenant and role validation and safe server calculations, persisted drafts without converting them to sent quotes until authorised action, tested round-trip with multiple items and invalid references, and made a PR for Issue #114.
+_What I learned:_ What quote draft persistence is, why drafts must be saved on server not localStorage only, and why server totals must win.
+_Evidence:_ PR for BD-022, Issue #114, screenshots of draft + refresh same draft + server totals + other-tenant blocked.
