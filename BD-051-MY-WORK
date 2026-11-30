@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-051-my-work`, made file `BD-051-responsive-navigation.md`, tested portal navigation at handset/tablet/desktop sizes, fixed focus trapping, menu toggle, current-route state and overflow, kept customer/station/supplier/platform navigation strictly distinct, tested keyboard-only and resized-screen behaviour, and made a PR for Issue #143.
+*What I learned:* What responsive means, what focus trapping is, why aria-expanded and aria-current matter, and why roles must never see each other's menu links.
+*Evidence:* PR for BD-051, Issue #143, screenshots at 360px / 768px / 1280px.
