@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-023-my-work`, made file `BD-023-quote-revisions.md`, defined a revision model preserving what the customer was originally sent, implemented new revisions without modifying historical sent versions or prior approvals, displayed version number / status clearly and recorded actor / change reason, tested concurrent revision conflict and rejection of editing locked / sent version, and made a PR for Issue #115.
+_What I learned:_ What quote revisions are, why sent versions must be immutable, and why approval must refer to the intended version.
+_Evidence:_ PR for BD-023, Issue #115, screenshots of V1 vs V2 totals + blocked edit sent + approval Version 2 + 409 stale.
