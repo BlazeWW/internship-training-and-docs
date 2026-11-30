@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-013-my-work`, made file `BD-013-customer-and-vehicle-search.md`, defined supported customer / vehicle search fields and pagination behaviour, implemented server-scoped search and stable sort order before UI filtering, provided responsive list / table results with useful empty states and reset controls, added tests for case sensitivity, pagination boundaries and tenant restrictions, and made a PR for Issue #105.
+_What I learned:_ What customer and vehicle search is, why search must be done on server not in UI, and why tenant scoping must be first.
+_Evidence:_ PR for BD-013, Issue #105, screenshots of search + filters + pagination + empty state + tenant-blocked test.
