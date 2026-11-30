@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-007-my-work`, made file `BD-007-reusable-typed-contracts-and-fixtures.md`, defined or refined reusable customer, vehicle, quote and tenant-scoped DTO fixtures, built small in-memory adapters that expose the same contract as service interfaces, made fixtures vary tenant and permissions so security tests can be written before integration, added examples and tests that demonstrate data ownership and predictable error returns, and made a PR for Issue #99.
+_What I learned:_ What DTOs, fixtures and mock adapters are, why IDs must never be shared across tenants, and why mock and real service must have the same contract.
+_Evidence:_ PR for BD-007, Issue #99, screenshots of DTO types + fixture factory + mock success / failure.
