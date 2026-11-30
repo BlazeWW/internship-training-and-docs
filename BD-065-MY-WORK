@@ -1,0 +1,3 @@
+*What I did:* I made branch `bd-065-my-work`, made file `BD-065-local-postgres-setup.md`, wrote pinned versions for Node, pnpm and Postgres, wrote steps to create a disposable test DB, migrate, seed fake data, test a query and clean up, and made a PR for Issue #157.
+*What I learned:* What PostgreSQL is, why we pin exact versions, why we never use production passwords locally, and how to set up a safe disposable DB.
+*Evidence:* PR for BD-065, Issue #157.
