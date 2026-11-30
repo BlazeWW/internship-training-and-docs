@@ -1,0 +1,4 @@
+_Activity 30: BD-035 - Delivery and Receipt Tracking_
+_What I did:_ I made branch `bd-035-my-work`, made file `BD-035-delivery-and-receipt-tracking.md`, defined delivery milestones and receipt authority with the technical lead, rendered meaningful status / timeline and explicit receipt confirmation, persisted receipt through approved adapter with error recovery, tested missing, delayed, partial and over-receipt cases, verified unrelated supplier cannot update another supplier's delivery, and made a PR for Issue #127.
+_What I learned:_ What delivery vs receipt means, why receipt must be explicit and not automatic, and why over-receipt and double receipt must be blocked.
+_Evidence:_ PR for BD-035, Issue #127, screenshots of timeline + partial receipt + over-receipt blocked
