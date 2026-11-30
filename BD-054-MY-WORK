@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-054-my-work`, made file `BD-054-light-dark-themes.md`, inventoried buttons, inputs, tables, alerts, shell, cards and modals in light and dark, fixed unreadable contrast/mismatched tokens in both themes, preserved stored/OS preference, checked focus/disabled/chart/table readability, and made a PR for Issue #146.
+*What I learned:* What theme tokens are, why hardcoded colours break dark mode, why contrast must pass in both themes, and why switching theme must never lose form data.
+*Evidence:* PR for BD-054, Issue #146, light + dark screenshots of same pages.S
