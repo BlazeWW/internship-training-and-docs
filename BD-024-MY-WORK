@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-024-my-work`, made file `BD-024-mobile-item-level-approvals.md`, built a small-screen quote view showing item, cost, choice and total impact clearly, allowed approve / decline per item and a clear review / confirm action using typed mock adapter initially, preserved selections on retry and handled stale / revised quote responses, used meaningful button labels, keyboard support and responsive layouts, tested unauthorised / expired quote handling, and made a PR for Issue #116.
+_What I learned:_ What item-level approval is, why each decision must be unambiguous on mobile, and why retry must keep selections.
+_Evidence:_ PR for BD-024, Issue #116, screenshots of mobile quote + approved total + retry keeps selections + stale blocked.
