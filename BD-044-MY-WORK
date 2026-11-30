@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-044-my-work`, made file `BD-044-tenant-onboarding.md`, defined onboarding steps for tenant identity, branding, initial roles and environment choices, built a progress checklist with typed fixtures while server contract is agreed, showed blockers and resume state with no invented completion, validated accessibility and mobile view, tested failed step, resume and tenant scoping, and made a PR for Issue #136.
+_What I learned:_ What tenant onboarding is, why progress must be real and not invented, and why a failed step must never look complete.
+_Evidence:_ PR for BD-044, Issue #136, screenshots of checklist + blocked step + resume state.
