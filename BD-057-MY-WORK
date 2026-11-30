@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-057-my-work`, made file `BD-057-threat-model.md`, drew trust boundaries for customer/station/supplier/platform, catalogued assets, actors, entry points, and abuse cases, ranked high-impact risks for session, tenant boundary, files, financial mutation and cloud secrets with mitigations and owners, and made a PR for Issue #149.
+*What I learned:* What a threat model is, what STRIDE means in simple terms, why we never trust client data, and why every high risk needs an owner and a lock.
+*Evidence:* PR for BD-057, Issue #149.S
