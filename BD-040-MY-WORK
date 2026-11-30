@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-040-my-work`, made file `BD-040-notification-preferences.md`, defined notification categories and permitted channels with the product lead, built accessible toggles with save / pending / error feedback, persisted preferences with server-side validation and tenant scoping, prevented sending on disabled channels, tested cancellation, invalid preferences and service failures, and made a PR for Issue #132.
+_What I learned:_ What notification preferences are, why a disabled channel must never be shown as delivered, and why saved vs unsaved state must be clear.
+_Evidence:_ PR for BD-040, Issue #132, screenshots of toggles + Saved state + blocked invalid preference.
