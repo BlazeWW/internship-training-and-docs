@@ -1,0 +1,3 @@
+What I did:* I made branch `bd-058-my-work`, made file `BD-058-cross-tenant-negative-tests.md`, created fake Tenant A/B fixtures and independent customer identities, tested GET/list/update/delete with foreign IDs across customer/vehicle/quote/invoice/parts, tested same-tenant different-customer denial, verified blocked attempts left DB unchanged, and made a PR for Issue #150.
+*What I learned:* What a tenant is, what cross-tenant leakage is, why negative tests must fail, why server must ignore tenantId from client, and why we must check DB unchanged after a blocked attempt.
+*Evidence:* PR for BD-058, Issue #150.SSSS
