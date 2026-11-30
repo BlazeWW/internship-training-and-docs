@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-028-my-work`, made file `BD-028-payment-events-and-invoice-states.md`, defined payment entry, correction and invoice state rules for manual workflows, persisted payment events separately from invoice totals with audit details, computed outstanding balances from valid events and guarded overpayment / reversal rules, provided a clear station UI state and tests for correction without rewriting history, and made a PR for Issue #120.
+_What I learned:_ What payment events are, why history must never be rewritten, and why overpay must be blocked.
+_Evidence:_ PR for BD-028, Issue #120, screenshots of invoice balance + correction event + overpay blocked.
