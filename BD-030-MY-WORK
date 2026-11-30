@@ -1,0 +1,4 @@
+_Activity 31: BD-030 - Vehicle Fitment Logic_
+_What I did:_ I made branch `bd-030-my-work`, made file `BD-030-vehicle-fitment-logic.md`, reviewed vehicle and parts provider contracts and current manual catalog behaviour, implemented confidence labels for matching and a documented manual override path, recorded override actor / reason and avoided asserting compatibility from weak matches, tested provider unavailability, conflicting fitment and override audit behaviour, and made a PR for Issue #122.
+_What I learned:_ What fitment confidence means, why uncertain / unknown must be shown as such, and why override must be logged and role-guarded.
+_Evidence:_ PR for BD-030, Issue #122, screenshots of EXACT / UNCERTAIN labels + override audit + provider-down fallback.SSS
