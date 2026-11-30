@@ -1,0 +1,3 @@
+_What I did:_ I made branch `bd-042-my-work`, made file `BD-042-customer-document-centre.md`, defined permitted reports / quotes / invoice downloads with per-customer ownership checks, implemented customer document list with type, date, status and safe links, handled missing / expired documents and unauthorised download attempts, tested Customer A vs B within same tenant and across tenants, and made a PR for Issue #134.
+_What I learned:_ What a customer document centre is, why ownership must be checked on server even for direct URLs, and why empty / expired / error states must stay understandable.
+_Evidence:_ PR for BD-042, Issue #134, screenshots of my-documents list + 403 blocked direct URL + expired state.
