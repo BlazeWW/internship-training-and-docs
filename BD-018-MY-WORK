@@ -1,0 +1,4 @@
+_Activity 34: BD-018 - Defect Severity Classification_
+_What I did:_ I made branch `bd-018-my-work`, made file `BD-018-defect-severity-classification.md`, agreed severity definitions for normal, advisory and critical inspection findings, created accessible badges, icons and explanatory text that do not rely on colour alone, used a typed severity enum / union and avoided arbitrary string comparisons, tested unsupported severity data and consistent display in reports, and made a PR for Issue #110.
+_What I learned:_ What defect severity means, why badges must use icon + text not colour alone, and why unknown must fail safe and never look like normal.
+_Evidence:_ PR for BD-018, Issue #110, screenshots of all 4 badges in light + dark mode + unknown fallback.
