@@ -1,0 +1,21 @@
+# Task 2 - Customer Tracking Risk Review
+
+## How customers should access their job page
+- Customer logs in, or uses a unique secure link sent to their own phone/email only.
+- Link must be tied to that customer's job ID only.
+
+## What they SHOULD see
+- Their job status, vehicle, dates, and their own items only.
+
+## What they should NOT see
+- Other customers, other jobs, prices for others, staff notes, internal costs.
+
+## Risks if links are shared
+- Anyone with the link can see that job. Link could be forwarded, screenshotted, or leaked.
+- Mitigation: links must expire, be single-customer scoped, and require login where possible.
+
+## Should links expire?
+- Yes. Expire after job is collected / after 7 days, and allow owner to revoke link.
+
+## Should login be required?
+- Yes for full details. A public link should only show limited status, no personal data.
