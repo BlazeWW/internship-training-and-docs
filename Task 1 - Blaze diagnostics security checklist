@@ -1,0 +1,31 @@
+# Task 1 - Blaze Diagnostics Security Checklist
+
+## 1. Login Risks
+- Strong passwords, lock after failed attempts, use 2FA for staff/admin
+- Show generic "login failed", never say if email or password was wrong
+
+## 2. Role-Based Access
+- Admin, Staff, Customer have different access
+- Customer can only see their own job, staff cannot see admin settings
+
+## 3. Customer Data Exposure
+- Never show one customer another customer's data, ID, phone number
+- Only show data needed for that job
+
+## 4. API Access Control
+- Every API call must check who is logged in and tenant / customer ID
+- Block access if user tries to access another customer's data
+
+## 5. Password Handling
+- Never store plain passwords, use hashing. Never log passwords.
+
+## 6. Environment Variables
+- Secrets in .env only, never in code. .env.example with fake values only.
+
+## 7. GitHub Secret Exposure
+- .gitignore must include .env. Never commit passwords, API keys, DB credentials.
+- If a secret is committed, change it immediately.
+
+## 8. Error Message Safety
+- Show generic errors to users. Log detailed errors for developers only.
+- Never show database, file path, or stack trace to users.
