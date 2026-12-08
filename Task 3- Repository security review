@@ -1,0 +1,16 @@
+# Task 3 - Repository Security Review
+
+## Checklist
+- [ ] .env is in .gitignore
+- [ ] .env.example exists with fake values only
+- [ ] No committed passwords
+- [ ] No committed API keys
+- [ ] No committed DB credentials
+- [ ] Security notes in docs
+
+## Findings / Action
+- If any box is unchecked, fix .gitignore, remove secret from history, and rotate / change the secret.
+- Never commit a real secret to fix a broken build.
+
+## Recommendation
+- Review repo before every PR. Check Files Changed tab for .env, keys, or passwords.
