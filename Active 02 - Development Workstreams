@@ -1,0 +1,14 @@
+# Notes - Active 02 Development Workstreams
+
+## Security Workstream - My Contribution
+- Validation: validate all customer input, reject invalid data.
+- Tenant scoping: search and API must be scoped to one tenant only.
+- Quote handling: drafts can be edited, sent versions are immutable, revisions create new version.
+- Approvals: customer can approve / decline each item separately, mobile-friendly.
+- Logging: log access, errors, and security events without logging passwords.
+
+## How it links to other workstreams
+- Product: secure features must be usable on mobile.
+- Engineering: implement validation and scoping in code.
+- QA: test unauthorised access, expired links, concurrent edits.
+- Cloud: secure hosting, SSL, backups.
