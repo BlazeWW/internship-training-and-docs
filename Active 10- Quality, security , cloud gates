@@ -1,0 +1,19 @@
+# Checklist - Active 10 Quality, Security, Cloud Gates
+
+## Quality Gate
+- [ ] All tasks documented clearly
+- [ ] No secrets in repo
+- [ ] PR reviewed
+
+## Security Gate
+- [ ] Validation and tenant scoping applied
+- [ ] No unauthorised access to other customers' data
+- [ ] Expired / stale links blocked
+
+## Cloud Gate
+- [ ] SSL enabled
+- [ ] Backup and restore tested
+- [ ] Vulnerability scan and log analysis done
+
+## Result
+- Pass / Fail with notes for any failed gate.
