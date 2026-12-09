@@ -1,0 +1,7 @@
+# Notes - 00 Production Readiness Roadmap
+## Roadmap from MVP to production-ready SaaS
+- MVP done, now fixing security, validation, tenant scoping, approvals, invoices.
+## My Cyber Security contribution
+- Checklists, risk reviews, repo review, API contracts, release gates.
+## Next
+- Finish all PRs, pass security gate, supervisor sign-off.
