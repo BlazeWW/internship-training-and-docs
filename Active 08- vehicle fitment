@@ -1,0 +1,7 @@
+# Notes - 08 Quote Handling
+## Rules
+- Draft: editable, saves totals, creates version.
+- Sent: immutable, cannot be edited. Revision creates new version.
+- Customer sees only their quote, never others.
+## Security
+- Log who sent, approved, declined. No price tampering via API.
