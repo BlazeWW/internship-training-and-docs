@@ -1,0 +1,6 @@
+# Notes - 13 Current Application State
+## Current route / page state after latest fixes
+- Customer tracking, job detail, quotes, invoices - working after fixes.
+## Security check
+- Login required, role access enforced, tenant scoping applied.
+- No secrets in code, no passwords in logs.
