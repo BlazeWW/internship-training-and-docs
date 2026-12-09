@@ -1,0 +1,7 @@
+# Notes - 09 Audit Logging
+## What to log
+- Login, logout, view job, approve/decline, send quote, access denied.
+## What NOT to log
+- Passwords, API keys, full card / ID numbers.
+## Reporting
+- Daily check for failed logins, unauthorised access, errors.
