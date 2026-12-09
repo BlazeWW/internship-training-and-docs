@@ -1,0 +1,7 @@
+# Notes - 01 Implementation Blueprint
+## How it should work
+- Customer logs in, sees only their job, approves/declines items.
+- Staff sees jobs, admin sees all with role control.
+## Security rules
+- Validate all input, scope all queries to tenant, never show other customers' data.
+- Sent quotes immutable, drafts editable with new version.
