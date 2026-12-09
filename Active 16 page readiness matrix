@@ -1,0 +1,7 @@
+# Checklist - 16 Page Readiness Matrix
+## Per-page readiness and production requirements
+- [ ] Page loads on mobile, no placeholder text
+- [ ] Customer sees only their data
+- [ ] Approve / decline works
+- [ ] No sensitive info in error messages
+- [ ] Unauthorised access blocked
