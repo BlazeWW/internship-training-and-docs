@@ -1,0 +1,9 @@
+# Notes - 01 Current Repo Cleanup Log
+## What was cleaned up
+- Archived old docs, separated active vs archive, removed placeholder / fake data.
+## What still needs refactoring
+- Check for leftover secrets, duplicate code, unscoped queries, missing validation.
+## My check
+- [ ] .env in .gitignore, .env.example with fake values only
+- [ ] No passwords, API keys, DB credentials committed
+- [ ] No placeholder text in production pages
