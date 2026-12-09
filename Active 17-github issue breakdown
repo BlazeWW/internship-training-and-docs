@@ -1,0 +1,10 @@
+# Notes - 17 GitHub Issue Breakdown
+## Issue backlog to create for next development phase
+- Issue: What is broken / missing.
+- Fix: What to do.
+- Test: How to test it.
+- Security: Who can see / change it.
+## Example
+- Issue: Customer can see other data.
+- Fix: Add tenant scoping check.
+- Test: Try unauthorised access - must be blocked.
