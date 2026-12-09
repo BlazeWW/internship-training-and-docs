@@ -1,0 +1,7 @@
+# Notes - 11 Performance and Testing
+## Tests I did
+- Unauthorised access: try to open another customer's job - must be blocked.
+- Expired link: must show expired, not data.
+- Concurrent edit: last save must not overwrite without warning.
+## Performance
+- Pages load fast on mobile, no large files, no sensitive data in URLs.
