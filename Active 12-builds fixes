@@ -1,0 +1,8 @@
+# Notes - 12 Station Detail Page Module Fix
+## Issue
+- Station customer / vehicle detail page build fix.
+## What I checked
+- Page builds without error, loads correct customer and vehicle only.
+- No sensitive error messages shown to user, detailed errors logged only.
+## Security
+- Page must check login and tenant before showing customer / vehicle detail.
