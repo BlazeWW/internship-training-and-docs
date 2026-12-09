@@ -1,0 +1,6 @@
+# Notes - 14 Forward Development Plan
+## Next production gates and sprint plan
+- Next: finish validation, tenant scoping, approvals, and invoice fixes.
+## Security rule for new work
+- Every new feature: who can see it, who can change it, what is logged.
+- No new feature without security check before PR.
