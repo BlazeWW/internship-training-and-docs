@@ -1,0 +1,9 @@
+# Notes - 11 Invoice Layout and Basic Screens
+## Invoice layout
+- Show: customer name, job, items, totals, date. Only that customer's invoice.
+- No placeholder text left, no fake data in production.
+## Basic screens
+- Customer detail, vehicle detail, job detail - each shows only that customer's data.
+## Security
+- Test unauthorised access: opening another customer's invoice must be blocked.
+- Test mobile: invoice readable, approve / decline buttons work.
