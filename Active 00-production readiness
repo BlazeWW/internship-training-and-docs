@@ -1,0 +1,7 @@
+# Review - 00 Production Readiness Roadmap
+## Where we are
+- MVP complete, now fixing security, validation, tenant scoping, approvals.
+## My contribution - Cyber Security
+- Checklists, risk reviews, repo review, secure area notes.
+## Next steps
+- Complete all PRs, pass security gate, get supervisor sign-off.
