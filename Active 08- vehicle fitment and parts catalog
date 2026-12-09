@@ -1,0 +1,7 @@
+# Notes - 08 Vehicle Fitment and Parts Catalog
+## South Africa vehicle lookup, make / model / year, and parts-fitment strategy
+- Lookup by make, model, year. Show only parts that fit that vehicle.
+- Validate make / model / year input, reject invalid values.
+## Security
+- Customer sees only their vehicle and their parts, never others.
+- Parts prices from trusted source only, no tampering via API.
