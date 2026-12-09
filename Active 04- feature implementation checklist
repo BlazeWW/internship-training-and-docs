@@ -1,0 +1,8 @@
+# Checklist - 04 Feature Implementation Checklists
+## For every feature
+- [ ] Validation - reject invalid input
+- [ ] Tenant scoping - user sees only their data
+- [ ] Role access - admin / staff / customer checked
+- [ ] Mobile test - approve / decline works
+- [ ] Error safety - no sensitive info in errors
+- [ ] Logging - access and changes logged, no passwords logged
