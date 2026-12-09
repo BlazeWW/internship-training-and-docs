@@ -1,0 +1,12 @@
+# Checklist - Active 07 Release Readiness
+
+## Before Release
+- [ ] All PRs merged and reviewed
+- [ ] No secrets committed
+- [ ] Validation, tenant scoping, and approvals tested
+- [ ] Sent quotes are immutable, drafts save correct totals
+- [ ] Mobile approval tested
+
+## Security
+- [ ] SSL, vulnerability scan, log check done
+- [ ] Backup and restore tested
