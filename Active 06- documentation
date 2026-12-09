@@ -1,0 +1,6 @@
+# Notes - 06 Validation and Approvals
+## Validation
+- Reject empty, negative, or invalid amounts. Validate dates, phone, email.
+## Approvals
+- Customer can approve/decline each item separately. Mobile-friendly buttons.
+- Approved items cannot be changed without new version and log.
