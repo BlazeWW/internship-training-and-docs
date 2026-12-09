@@ -1,0 +1,6 @@
+# Notes - 05 Customer Experience Workflow
+## Customer journey
+- Receive secure link -> view job -> approve/decline items -> get confirmation.
+## Security
+- Link tied to one customer only, expires, no personal data on public link.
+- Full details only after login.
